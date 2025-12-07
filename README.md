@@ -1,116 +1,140 @@
-# 🧺 Lavandería "Grecia" - Sistema de Gestión
+﻿#  Lavandería "Grecia" - Sistema de Gestión Completo
 
-Sistema web completo para gestionar cotizaciones, seguimiento de pedidos y administración de órdenes en una lavandería.
+![Lavandería Grecia](favicon.png)
 
-## ✨ Características
+Sistema web moderno y funcional para gestionar cotizaciones, seguimiento de pedidos y administración de órdenes en una lavandería profesional. Completamente responsivo y optimizado para dispositivos móviles.
 
-- **Cotización Online**: Clientes solicitan servicios con descripción y contacto.
-- **Seguimiento de Pedidos**: Consulta el estado en tiempo real con ID de pedido.
-- **Panel Administrativo**: Gestiona pedidos, cambia estados y notifica por WhatsApp.
-- **Chat Widget**: Asistente automático para consultas frecuentes.
-- **Login Seguro**: Acceso restringido al panel administrativo.
-- **Diseño Responsivo**: Interfaz moderna y adaptable a móviles.
+##  Características Principales
 
-## 🛠️ Tecnologías
+- ** Cotización Online**: Clientes solicitan servicios con descripción detallada
+- ** Seguimiento de Pedidos**: Consulta el estado en tiempo real con ID único
+- ** Panel Administrativo**: Gestión completa de pedidos con cambios de estado
+- ** Chat Interactivo**: Bot asistente con menú de opciones contextuales
+- ** WhatsApp Integration**: Notificaciones automáticas al cliente
+- ** Login Seguro**: Acceso restringido al panel administrativo
+- ** Diseño Responsive**: Funciona perfectamente en móvil, tablet y desktop
+- ** Interfaz Moderna**: Diseño profesional con emojis y colores atractivos
 
-- **HTML5** - Estructura semántica
-- **CSS3** - Diseño responsivo con variables CSS
-- **JavaScript Vanilla** - Lógica sin dependencias externas
+##  Tecnologías
 
-## 📋 Servicios Disponibles
+- **HTML5** - Estructura semántica y accesible
+- **CSS3** - Diseño responsivo con variables CSS y media queries
+- **JavaScript Vanilla** - Lógica sin dependencias externas (0 librerías)
 
-- Lavado
-- Secado
-- Planchado
-- Costuras
+##  Servicios Disponibles
 
-## 🚀 Cómo Usar
+| Servicio | Descripción |
+|----------|-------------|
+|  Lavado | Lavado profundo y profesional de ropa |
+|  Secado | Secado rápido y cuidadoso |
+|  Planchado | Planchado profesional de prendas |
+|  Costuras | Reparaciones, ajustes y confecciones |
 
-1. **Abre el proyecto:**
-   ```bash
-   git clone https://github.com/TU_USUARIO/projecto.git
-   cd projecto
-   ```
+##  Cómo Usar
 
-2. **Inicia un servidor local** (recomendado):
-   - Opción A: Usa [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) en VS Code
-   - Opción B: `python -m http.server 8000` (Python 3)
-   - Opción C: `npx http-server` (Node.js)
+### 1. Clonar el Repositorio
+\\\ash
+git clone https://github.com/bhernandezba/lavanderia-grecia.git
+cd lavanderia-grecia
+\\\
 
-3. **Abre en el navegador:**
-   ```
-   http://localhost:8000
-   ```
+### 2. Iniciar Servidor Local
+Elige una opción:
 
-## 📝 Funcionalidades Detalladas
+**Opción A - Live Server (VS Code)**
+- Instala la extensión [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+- Click derecho en \index.html\  "Open with Live Server"
 
-### 👤 Cliente
-- Completa formulario de cotización
-- Recibe ID de pedido único
-- Consulta estado en cualquier momento
-- Interactúa con chat automático
+**Opción B - Python 3**
+\\\powershell
+python -m http.server 8000
+\\\
 
-### 🔐 Administrador
-- **Login:** usuario: `admin` | contraseña: `1234`
-- Ver tabla completa de pedidos
-- Cambiar estados: Lavando → Listo → Entregado
-- Envía notificaciones automáticas por WhatsApp
-- Acceso desde panel fijo en pantalla
+**Opción C - Node.js**
+\\\powershell
+npx http-server
+\\\
 
-### 💬 Chat Widget
-- Responde automáticamente preguntas sobre precios y estado
-- Flotante en esquina inferior derecha
-- Minimizable y maximizable
+### 3. Abrir en Navegador
+\\\
+http://localhost:8000
+\\\
 
-## 🔐 Seguridad
+##  Guía de Uso
 
-- Escape de HTML para prevenir inyecciones XSS
-- Validación básica de campos
-- Login en memoria (considera base de datos para producción)
+### Para Clientes 
 
-## 📱 Responsive Design
+1. **Cotización**
+   - Completa el formulario con nombre, contacto y descripción
+   - Selecciona el servicio deseado
+   - Recibe un ID de pedido único (ej: P1, P2)
 
-- Mobile-first approach
-- Breakpoints automáticos
-- Interfaz táctil optimizada
+2. **Seguimiento**
+   - Ingresa tu ID de pedido en "Seguimiento de Pedido"
+   - Consulta el estado actual de tu orden
+   - Estados posibles: En recepción, Lavando, Listo para entrega, Entregado
 
-## 📂 Estructura del Proyecto
+3. **Chat Bot**
+   - Click en  para abrir el chat
+   - Selecciona una opción (1-5): Servicios, Precios, Estado, Horarios, Contacto
+   - Escribe "menu" para volver al menú principal
 
-```
-projecto/
-├── index.html       # Estructura HTML principal
-├── index.css        # Estilos (variables CSS, componentes)
-├── code.js          # Lógica de aplicación
-└── README.md        # Este archivo
-```
+### Para Administrador 
 
-## 🎨 Colores y Tema
+**Credenciales:** Usuario: admin | Contraseña: 1234
 
-- **Primario:** #15355f (Azul oscuro)
-- **Secundario:** #153563
-- **Fondo:** #f4f7fb (Gris claro)
-- **Cards:** #ffffff (Blanco)
-- **Texto:** #2c2c2c (Gris oscuro)
+**Funcionalidades:**
+- Ver tabla completa de todos los pedidos
+- Cambiar estado: Lavando  Listo  Entregado
+- Enviar notificaciones automáticas por WhatsApp
+- Guardar pedidos en memoria (durante la sesión)
 
-## 🔮 Mejoras Futuras
+##  Información de Contacto
 
-- [ ] Integración con WhatsApp API oficial
+ **Ubicación:** Av. Grecia 3109, 7780092 Ñuñoa, Región Metropolitana
+ **WhatsApp:** +56 9 3316 9831
+ **Email:** info@lavanderiagrecia.com
+ **Horarios:** Lunes-Viernes 8:00 AM - 6:00 PM | Sábado 9:00 AM - 4:00 PM
+
+##  Responsividad
+
+ Móvil Pequeño (320-480px) |  Móvil (481-768px) |  Tablet (769-1024px) |  Desktop (1025px+)
+
+##  Estructura
+
+\\\
+ index.html
+ index.css
+ code.js
+ favicon.png
+ README.md
+\\\
+
+##  Seguridad
+
+-  Escape de HTML para prevenir XSS
+-  Validación de campos en formularios
+-  Login básico en memoria
+
+##  Mejoras Futuras
+
+- [ ] Integración WhatsApp API oficial
 - [ ] Base de datos (Firebase, MongoDB)
-- [ ] Autenticación segura (JWT)
-- [ ] Dashboard con gráficos de ingresos
+- [ ] Autenticación JWT
+- [ ] Dashboard con gráficos
 - [ ] Sistema de pago online
 - [ ] Notificaciones por email
 - [ ] Historial de clientes
-- [ ] Reportes mensales
+- [ ] Reportes mensuales
 
-## 📞 Contacto
+##  Licencia
 
-Para soporte o sugerencias, contacta a través del chat integrado o por WhatsApp.
-
-## 📄 Licencia
-
-Este proyecto es de uso libre. Siéntete libre de modificarlo según tus necesidades.
+Este proyecto es de uso libre bajo licencia MIT.
 
 ---
 
-**Desarrollado con ❤️ para Lavandería Grecia**
+**Versión:** 1.0 Final
+**Última actualización:** Diciembre 7, 2025
+**Estado:**  Producción
+
+*Desarrollado con  para Lavandería Grecia*
