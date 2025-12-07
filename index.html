@@ -3,96 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Lavandería - Sistema Completo</title>
+    <title>Lavandería Grecia "LavaSeco"</title>
+    <link rel="icon" type="image/png" href="./favicon.png">
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
 <!-- NAV -->
 <nav>
-    <h1>Lavanderia "Grecia"</h1>
-    <button id="adminBtn">Admin</button>
+    <h1>👕 Lavandería "Grecia"</h1>
+    <button id="adminBtn">🔐 Admin</button>
 </nav>
 
 <!-- HERO -->
 <section class="hero">
     <h2>Servicio Profesional de Lavado, Secado, Planchado y Costuras</h2>
-    <p>Calidad, rapidez y seguimiento en línea.</p>
+    <p>✨ Calidad, rapidez y seguimiento en línea.</p>
 </section>
 
 <!-- COTIZACIÓN -->
 <div class="card">
-    <h2>Cotización</h2>
-
+    <h2>📋 Cotización</h2>
     <form id="cotForm">
         <label>Nombre</label>
-        <input id="clienteNombre">
+        <input id="clienteNombre" required>
 
         <label>Contacto (WhatsApp)</label>
-        <input id="clienteContacto">
+        <input id="clienteContacto" type="tel" required>
 
         <label>Servicio</label>
-        <select id="clienteServicio">
-            <option>Lavado</option>
-            <option>Secado</option>
-            <option>Planchado</option>
-            <option>Costuras</option>
+        <select id="clienteServicio" required>
+            <option value="">-- Selecciona un servicio --</option>
+            <option value="Lavado">🧺 Lavado</option>
+            <option value="Secado">🌬️ Secado</option>
+            <option value="Planchado">👔 Planchado</option>
+            <option value="Costuras">🪡 Costuras</option>
         </select>
 
         <label>Descripción</label>
-        <textarea id="clienteDescripcion"></textarea>
+        <textarea id="clienteDescripcion" placeholder="Describe tu pedido..." required></textarea>
 
-        <button type="submit">Enviar cotización</button>
+        <button type="submit">📤 Enviar cotización</button>
     </form>
-
     <p id="cotStatus"></p>
 </div>
 
 <!-- SEGUIMIENTO -->
 <div class="card">
-    <h2>Seguimiento de Pedido</h2>
-    <input id="seguimientoID" placeholder="ID de pedido">
-    <button onclick="buscarPedido()">Consultar</button>
+    <h2>🔍 Seguimiento de Pedido</h2>
+    <input id="seguimientoID" placeholder="Ej: P1, P2...">
+    <button onclick="buscarPedido()">📦 Consultar</button>
     <p id="resultadoSeguimiento"></p>
 </div>
 
 <!-- CHAT -->
 <div class="chat" id="chatBox">
     <div class="messages" id="chatLog"></div>
-    <input id="chatInput" placeholder="Escribe tu mensaje">
+    <div style="display:flex;gap:5px;padding:10px;">
+        <input id="chatInput" placeholder="Escribe tu pregunta..." style="flex:1;min-width:0;">
+        <button id="chatSend" style="padding:10px 20px;background:#15355f;color:white;border:none;border-radius:6px;cursor:pointer;white-space:nowrap;">Enviar</button>
+    </div>
 </div>
 <button id="chatToggle" class="chat-toggle">💬</button>
 
 <!-- PANEL ADMIN -->
 <div class="admin hidden" id="adminPanel">
-    <div class="card" style="max-width:900px">
-        <h2>Panel Administrativo</h2>
+    <div class="card" style="max-width:1100px;margin:30px auto;width:95%;">
+        <h2>🖥️ Panel Administrativo</h2>
         <table>
             <thead>
                 <tr>
-                    <th>ID</th><th>Cliente</th><th>Servicio</th><th>Estado</th><th>Acciones</th>
+                    <th>ID</th>
+                    <th>Cliente</th>
+                    <th>Servicio</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
                 </tr>
             </thead>
             <tbody id="tablaPedidos"></tbody>
         </table>
-         <button id="logout">Cerrar Sesión</button>
+        <button id="logout" style="margin-top:20px;background:#dc3545;color:white;">🚪 Cerrar Sesión</button>
     </div>
 </div>
 
 <!-- LOGIN ADMIN -->
 <div class="login hidden" id="loginPanel">
     <div class="card">
-        <h2>Acceso Administrativo</h2>
-
+        <h2>🔐 Acceso Administrativo</h2>
         <label>Usuario</label>
-        <input id="adminUser" type="text">
+        <input id="adminUser" type="text" placeholder="admin">
 
         <label>Contraseña</label>
-        <input id="adminPass" type="password">
+        <input id="adminPass" type="password" placeholder="1234">
 
-        <button id="loginBtn">Entrar</button>
+        <button id="loginBtn">🔓 Entrar</button>
+        <p style="font-size:0.9rem;color:#666;margin-top:15px;">
+            <strong>Demo:</strong> Usuario: admin | Contraseña: 1234
+        </p>
     </div>
 </div>
+
+<!-- FOOTER -->
+<footer style="background:#15355f;color:white;padding:30px;text-align:center;margin-top:50px;border-top:3px solid #153563;">
+    <h3>📍 Lavandería "Grecia"</h3>
+    <p style="margin:10px 0;">
+        📌 Av. Grecia 3109, 7780092 Ñuñoa, Región Metropolitana<br>
+        📱 <strong>+56 9 3316 9831</strong><br>
+        📧 info@lavanderiagrecia.com<br>
+        <br>
+        ⏰ Lunes - Viernes: 8:00 AM - 6:00 PM | Sábado: 9:00 AM - 4:00 PM
+    </p>
+    <p style="font-size:0.9rem;margin-top:15px;border-top:1px solid rgba(255,255,255,0.3);padding-top:10px;">
+        © 2025 Lavandería Grecia. Todos los derechos reservados.
+    </p>
+</footer>
 
 <script src="code.js"></script>
 </body>
