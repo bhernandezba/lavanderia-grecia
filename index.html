@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Lavandería - Sistema Completo</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+    <h1>Lavanderia "Grecia"</h1>
+    <button id="adminBtn">Admin</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Servicio Profesional de Lavado, Secado, Planchado y Costuras</h2>
+    <p>Calidad, rapidez y seguimiento en línea.</p>
+</section>
+
+<!-- COTIZACIÓN -->
+<div class="card">
+    <h2>Cotización</h2>
+
+    <form id="cotForm">
+        <label>Nombre</label>
+        <input id="clienteNombre">
+
+        <label>Contacto (WhatsApp)</label>
+        <input id="clienteContacto">
+
+        <label>Servicio</label>
+        <select id="clienteServicio">
+            <option>Lavado</option>
+            <option>Secado</option>
+            <option>Planchado</option>
+            <option>Costuras</option>
+        </select>
+
+        <label>Descripción</label>
+        <textarea id="clienteDescripcion"></textarea>
+
+        <button type="submit">Enviar cotización</button>
+    </form>
+
+    <p id="cotStatus"></p>
+</div>
+
+<!-- SEGUIMIENTO -->
+<div class="card">
+    <h2>Seguimiento de Pedido</h2>
+    <input id="seguimientoID" placeholder="ID de pedido">
+    <button onclick="buscarPedido()">Consultar</button>
+    <p id="resultadoSeguimiento"></p>
+</div>
+
+<!-- CHAT -->
+<div class="chat" id="chatBox">
+    <div class="messages" id="chatLog"></div>
+    <input id="chatInput" placeholder="Escribe tu mensaje">
+</div>
+<button id="chatToggle" class="chat-toggle">💬</button>
+
+<!-- PANEL ADMIN -->
+<div class="admin hidden" id="adminPanel">
+    <div class="card" style="max-width:900px">
+        <h2>Panel Administrativo</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th><th>Cliente</th><th>Servicio</th><th>Estado</th><th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tablaPedidos"></tbody>
+        </table>
+         <button id="logout">Cerrar Sesión</button>
+    </div>
+</div>
+
+<!-- LOGIN ADMIN -->
+<div class="login hidden" id="loginPanel">
+    <div class="card">
+        <h2>Acceso Administrativo</h2>
+
+        <label>Usuario</label>
+        <input id="adminUser" type="text">
+
+        <label>Contraseña</label>
+        <input id="adminPass" type="password">
+
+        <button id="loginBtn">Entrar</button>
+    </div>
+</div>
+
+<script src="code.js"></script>
+</body>
+</html>

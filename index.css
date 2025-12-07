@@ -1,0 +1,223 @@
+/* ============================
+   ESTILO GLOBAL
+=============================== */
+:root {
+    --primary: #15355f;
+    --primary-dark: #153563;
+    --bg: #f4f7fb;
+    --text: #2c2c2c;
+    --card-bg: #ffffff;
+    --radius: 12px;
+    --shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    scroll-behavior: smooth;
+}
+
+/* ============================
+   NAVBAR
+=============================== */
+nav {
+    background: var(--primary);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow);
+}
+
+nav h1 {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+nav button {
+    background: white;
+    color: var(--primary);
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 8px 18px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+nav button:hover {
+    background: #e8e8e8;
+}
+
+/* ============================
+   HERO
+=============================== */
+.hero {
+    padding: 70px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #e8f1ff, #f8fbff);
+    box-shadow: inset 0 0 40px rgba(0,0,0,0.05);
+}
+
+.hero h2 {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+/* ============================
+   BOTONES
+=============================== */
+button, .whatsapp-btn {
+    padding: 12px 22px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+    margin-top: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+    box-shadow: var(--shadow);
+    transition: 0.25s;
+}
+
+button:hover, .whatsapp-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* ============================
+   CARDS
+=============================== */
+.card {
+    background: var(--card-bg);
+    padding: 30px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 600px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 1.6rem;
+}
+
+/* ============================
+   FORMULARIOS
+=============================== */
+input, select, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 10px;
+    border-radius: var(--radius);
+    border: 1px solid #d6d6d6;
+    font-size: 1rem;
+    background: #fafafa;
+    transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(26,115,232,0.2);
+}
+
+/* ============================
+   CHAT WIDGET
+=============================== */
+.chat {
+    position: fixed;
+    bottom: 90px;
+    right: 25px;
+    width: 300px;
+    height: 380px;
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    display: none;
+    flex-direction: column;
+}
+
+.chat-toggle {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: var(--primary);
+    color: white;
+    font-size: 1.4rem;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    transition: 0.2s;
+}
+
+.chat-toggle:hover {
+    transform: translateY(-3px);
+    background: var(--primary-dark);
+}
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px;
+}
+
+.messages p {
+    background: #e9eef7;
+    padding: 10px;
+    border-radius: var(--radius);
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+#chatInput {
+    border-top: 1px solid #ddd;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 0 0 var(--radius) var(--radius);
+}
+
+/* ============================
+   PANEL ADMIN
+=============================== */
+.admin, .login {
+    position: fixed;
+    top: 0; 
+    left: 0;
+    width: 100%; 
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.admin table {
+    width: 100%;
+    background: var(--card-bg);
+}
+
+.admin table th,
+.admin table td {
+    padding: 12px;
+    border-bottom: 1px solid #e6e6e6;
+    text-align: left;
+}
